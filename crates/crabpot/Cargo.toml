@@ -68,7 +68,7 @@ crabpot-linux.workspace = true
 
 [target.'cfg(target_os = "linux")'.dev-dependencies]
 # The signal test blocks a signal in its own thread before it starts the helper.
-nix = { version = "0.31", default-features = false, features = ["signal"] }
+nix = { version = "0.32", default-features = false, features = ["signal"] }
 
 [target.'cfg(windows)'.dependencies]
 # `ProcessIdToSessionId` and a file's DACL, the Windows calls the facade makes

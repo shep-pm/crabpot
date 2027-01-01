@@ -68,12 +68,12 @@ crabpot-linux.workspace = true
 
 [target.'cfg(target_os = "linux")'.dev-dependencies]
 # The signal test blocks a signal in its own thread before it starts the helper.
-nix = { version = "0.31", default-features = false, features = ["signal"] }
+nix = { version = "0.32", default-features = false, features = ["signal"] }
 
 [target.'cfg(windows)'.dependencies]
 # `ProcessIdToSessionId` and a file's DACL, the Windows calls the facade makes
 # itself. Tokio already pulls the crate into the lock.
-windows-sys = { version = "0.61", default-features = false, features = [
+windows-sys = { version = "0.101", default-features = false, features = [
     "Win32_Foundation",
     "Win32_Security",
     "Win32_Security_Authorization",
